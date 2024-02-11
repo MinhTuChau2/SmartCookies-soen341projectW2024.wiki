@@ -47,7 +47,7 @@ Risks : High, this will satisfy the user's experience.
 Difficulty(on 10): 9
 Responsible : Carmen
 
-Issue #2: As a user, I want to see the status of the vehicles to see available cars.
+Issue #1: As a user, I want to see the status of the vehicles to see available cars.
 - Create the frontend of the status of the cars.
 - Implement logic to determine the availability
 Due date: March 11
