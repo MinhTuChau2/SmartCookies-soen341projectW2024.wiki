@@ -1,17 +1,58 @@
--Issue # from your repository.
+Issue #5: As a user, I need a home page to know what the website offers.
+- Design the frontend layout and content structure.
+- Create buttons associated to other pages.
+- Add all the content needed architecture.
+Due date: February 25
+Priority : High
+Risks : High, it is the home page where all our main functionalities of the web application will refer to.
+Difficulty(on 10): 7
+Responsible : Amira 
 
--User story/Task title.
+Issue #6: As a user, I need to be able to see the display of all the cars to make a choice.
+- Design the frontend of the car listing.
+- Create the frontend of the filtering system
+Due date: February 25
+Priority : High
+Risks : High, it is the main place where the user is going to spend his time on. Also, this tasks needs to be done to allow other tasks to start.
+Difficulty(on 10): 7
+Responsible : Mohamed 
 
--Story points associated with a User story (US)/task.
+Issue #4: As a user, I want to log in to access my account.
+- Create a frontend for the login page
+- Create a frontend user authentication system
+- Store the user in the database
+Due date: February 25
+Priority : High
+Risks : High, it will allow the owner to keep track of the number of users.
+Difficulty(on 10): 5
+Responsible : Carmen
 
--Due date.
+Issue #3: As a user, I want to make reservations to plan my trip.
+- Create the frontend page where the user can fill out its information.
+- Store the information in a database, see if it is valid.
+- Contact the owner of the car for the reservation.
+Due date: March 11
+Priority : High
+Risks : High, without this feature, the web application is useless.
+Difficulty(on 10): 9
+Responsible : Hawra
 
--Associated tasks/Task description.
+Issue #2: As a user, I want to create/access my account (stored) to be able to see my history search/rented cars.
+- Create the frontend for the history page.
+- Store the information about the searched/rented cars in a database.
+- Connect the frontend and backend.
+Due date: March 11
+Priority : High
+Risks : High, this will satisfy the user's experience.
+Difficulty(on 10): 9
+Responsible : Carmen
 
--Priority (low, medium, high) based on your discussion with your TA.
-
--Risk (low, medium, high) and a brief explanation.
-
--Responsible. The team member who is accountable for the task.
-
+Issue #2: As a user, I want to see the status of the vehicles to see available cars.
+- Create the frontend of the status of the cars.
+- Implement logic to determine the availability
+Due date: March 11
+Priority : High
+Risks : High, this avoid a car being rented twice. This task follows the user storie #6.
+Difficulty(on 10): 7
+Responsible : MinhTu
 
