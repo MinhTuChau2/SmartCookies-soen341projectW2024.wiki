@@ -35,7 +35,7 @@ Due date: March 11
 Priority : High
 Risks : High, without this feature, the web application is useless.
 Difficulty(on 10): 9
-Responsible : Hawra
+Responsible : Hawraa
 
 Issue #2: As a user, I want to create/access my account (stored) to be able to see my history search/rented cars.
 - Create the frontend for the history page.
