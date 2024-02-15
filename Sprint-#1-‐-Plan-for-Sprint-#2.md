@@ -4,7 +4,9 @@
 - Add all the content needed architecture.
 
 Due date: February 25
+
 Priority : High
+
 Risks : High, it is the home page where all our main functionalities of the web application will refer to.
 
 Difficulty(on 10): 7
@@ -16,7 +18,9 @@ Responsible : Amira
 - Create the frontend of the filtering system
 
 Due date: February 25
+
 Priority : High
+
 Risks : High, it is the main place where the user is going to spend his time on. Also, this tasks needs to be done to allow other tasks to start.
 
 Difficulty(on 10): 7
@@ -29,7 +33,9 @@ Responsible : Mohamed
 - Store the user in the database
 
 Due date: February 25
+
 Priority : High
+
 Risks : High, it will allow the owner to keep track of the number of users.
 
 Difficulty(on 10): 5
@@ -42,7 +48,9 @@ Responsible : Carmen
 - Contact the owner of the car for the reservation.
 
 Due date: March 11
+
 Priority : High
+
 Risks : High, without this feature, the web application is useless.
 
 Difficulty(on 10): 9
@@ -55,7 +63,9 @@ Responsible : Hawraa
 - Connect the frontend and backend.
 
 Due date: March 11
+
 Priority : High
+
 Risks : High, this will satisfy the user's experience.
 
 Difficulty(on 10): 9
@@ -67,7 +77,9 @@ Responsible : Carmen
 - Implement logic to determine the availability
 
 Due date: March 11
+
 Priority : High
+
 Risks : High, this avoid a car being rented twice. This task follows the user storie #6.
 
 Difficulty(on 10): 7
