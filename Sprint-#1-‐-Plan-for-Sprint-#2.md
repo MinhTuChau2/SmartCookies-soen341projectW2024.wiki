@@ -2,6 +2,7 @@
 - Design the frontend layout and content structure.
 - Create buttons associated to other pages.
 - Add all the content needed architecture.
+
 Due date: February 25
 Priority : High
 Risks : High, it is the home page where all our main functionalities of the web application will refer to.
@@ -13,6 +14,7 @@ Responsible : Amira
 **Issue #6: As a user, I need to be able to see the display of all the cars to make a choice.**
 - Design the frontend of the car listing.
 - Create the frontend of the filtering system
+
 Due date: February 25
 Priority : High
 Risks : High, it is the main place where the user is going to spend his time on. Also, this tasks needs to be done to allow other tasks to start.
@@ -25,6 +27,7 @@ Responsible : Mohamed
 - Create a frontend for the login page
 - Create a frontend user authentication system
 - Store the user in the database
+
 Due date: February 25
 Priority : High
 Risks : High, it will allow the owner to keep track of the number of users.
@@ -37,6 +40,7 @@ Responsible : Carmen
 - Create the frontend page where the user can fill out its information.
 - Store the information in a database, see if it is valid.
 - Contact the owner of the car for the reservation.
+
 Due date: March 11
 Priority : High
 Risks : High, without this feature, the web application is useless.
@@ -49,6 +53,7 @@ Responsible : Hawraa
 - Create the frontend for the history page.
 - Store the information about the searched/rented cars in a database.
 - Connect the frontend and backend.
+
 Due date: March 11
 Priority : High
 Risks : High, this will satisfy the user's experience.
@@ -60,6 +65,7 @@ Responsible : Carmen
 **Issue #1: As a user, I want to see the status of the vehicles to see available cars.**
 - Create the frontend of the status of the cars.
 - Implement logic to determine the availability
+
 Due date: March 11
 Priority : High
 Risks : High, this avoid a car being rented twice. This task follows the user storie #6.
