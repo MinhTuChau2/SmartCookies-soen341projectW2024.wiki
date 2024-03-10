@@ -11,7 +11,7 @@ Frontend
 5. Run the application: 'npm run dev' in the IDE's terminal.
 
 Backend
-
+(side note: both terminals need to be running at the same time)
 6. Run the virtual environment: Navigate to the cd 'myworld' directory, then cd 'Scripts' and run .\activate in a separate terminal.
 6. In that separate terminal, navigate to the backend directory: 'carrental'. 
 7. Run the backend server: 'python manage.py runserver'.
