@@ -1,5 +1,6 @@
-**Issue #: Implement new feature **
+**Issue #98: Implement new feature **
 
+As a customer, I want to be able to collect Cookie Points after my purchases to get a discount on my next purchases.
 
 Priority : medium
 
@@ -11,7 +12,7 @@ Responsible : Minhtu, Carmen
 
 **Issue #: Implement Static Analysis **
 
-
+Implement Static Analysis.
 
 Priority : low
 
